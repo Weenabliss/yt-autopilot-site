@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — YT-Autopilot Studio</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; background: #ffffff; color: #0f172a; line-height: 1.7; }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 48px 24px; }
+    h1 { font-size: 32px; margin-bottom: 8px; }
+    h2 { font-size: 20px; margin-top: 28px; }
+    .muted { color: #64748b; font-size: 14px; }
+    a { color: #0284c7; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Privacy Policy</h1>
+    <p class="muted">Last updated: December 7, 2026</p>
+
+    <h2>1. Local-First Architecture</h2>
+    <p>YT-Autopilot Studio runs locally on the creator's own computer. We do not operate a central cloud server that collects, sells, or shares your personal data or media files.</p>
+
+    <h2>2. TikTok Data Accessed</h2>
+    <p>When you authorize YT-Autopilot Studio with TikTok Login Kit and Content Posting API, the Application accesses only the minimum scopes you grant:</p>
+    <ul>
+      <li><code>user.info.basic</code>: Used strictly to display your connected TikTok nickname and avatar inside the local publishing dialog so you can confirm which account you are posting to.</li>
+      <li><code>video.upload</code> and <code>video.publish</code>: Used strictly to upload and publish videos that you explicitly approve.</li>
+    </ul>
+
+    <h2>3. Storage &amp; Security</h2>
+    <p>OAuth access and refresh tokens are stored exclusively on your local machine in a git-ignored directory (<code>secrets/tiktok_token.json</code>) and are never transmitted to any third party other than TikTok's official API endpoints (<code>open.tiktokapis.com</code>).</p>
+
+    <h2>4. Data Deletion</h2>
+    <p>You may delete all stored credentials at any time by removing <code>secrets/tiktok_token.json</code> on your computer and revoking app permissions in your TikTok account settings.</p>
+
+    <p style="margin-top:36px;"><a href="./index.html">&larr; Back to Home</a> · <a href="./terms.html">Terms of Service</a></p>
+  </div>
+</body>
+</html>
